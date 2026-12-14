@@ -32,7 +32,7 @@ This project uses SQL to investigate customer purchasing patterns, repeat purcha
 
 | Tool | Purpose |
 |---|---|
-| MySQL | Database management and analysis |
+| MySQL 8.0+ | Database management and analysis |
 | MySQL Workbench | SQL query execution |
 | SQL | Data analysis and business insights |
 
@@ -134,13 +134,13 @@ Based on the SQL query outputs:
 
 | Metric | Result |
 |---|---:|
-| Total Customers Analyzed | 544 |
+| Customers with at least one completed order | 544 |
 | Repeat Customers | 369 |
 | Repeat Customer Rate | 67.83% |
 
 **Key Observations**
 
-- Repeat customers represent 67.83% of the analyzed customer base.
+- Repeat customers represent 67.83% of customers with at least one completed order.
 - Customer purchase frequency helps distinguish one-time buyers from returning customers.
 - Revenue ranking helps identify customers contributing higher revenue.
 - Cohort analysis provides a month-by-month view of customer retention.
@@ -180,9 +180,9 @@ Customer-Retention-Cohort-Analysis/
 
 ### ▶️ How to Run the Project
 
-1. Install MySQL Server and MySQL Workbench.
+1. Install MySQL Server 8.0 or later and MySQL Workbench.
 2. Download or clone this repository.
-3. Create or select the database `customer_retention_db`.
+3. Create or select the project database.
 4. Import the four CSV datasets into MySQL.
 5. Ensure the imported table and column names match the SQL script.
 6. Open `customer_retention_analysis.sql` in MySQL Workbench.

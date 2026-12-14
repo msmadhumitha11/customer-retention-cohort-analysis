@@ -1,0 +1,7 @@
+# Project: Customer Retention & Cohort Analysis
+# Database: MySQL 8.0+
+# SQL-only project. No Python packages required.
+
+# Required software:
+# 1. MySQL Server 8.0 or later
+# 2. MySQL Workbench

@@ -1,97 +1,209 @@
-## Customer Retention & Cohort Analysis Using MySQL
+# Customer Retention & Cohort Analysis Using MySQL
 
 **A Data Analytics Project | SQL | Customer Behavior | Revenue Analysis | Cohort Retention**
 
-## 📌 Project Overview
+### 📌 Project Overview
 
 This project analyzes e-commerce customer purchasing behavior, revenue, repeat purchases, and customer retention using **MySQL**.
 
-Using four datasets — customers, orders, products, and order items — this project explores purchasing patterns, identifies repeat customers, analyzes revenue, and measures monthly customer retention through cohort analysis.
+Using four datasets — Customers, Orders, Products, and Order Items — the project explores purchasing patterns, identifies repeat customers, analyzes product and category revenue, and measures monthly customer retention through cohort analysis.
 
-## 🎯 Business Problem
+The objective is to transform transactional data into meaningful business insights using SQL.
 
-Businesses need to understand whether customers return after their first purchase, how purchasing behavior changes over time, and which customer cohorts demonstrate stronger retention.
+### 🎯 Business Problem
 
-This project uses SQL to analyze these patterns and support data-driven business decisions.
+Understanding customer retention is essential for e-commerce businesses. Acquiring new customers is important, but understanding whether existing customers return and continue purchasing is equally valuable.
 
-## 🎯 Project Objectives
+This project uses SQL to investigate customer purchasing patterns, repeat purchase behavior, revenue contribution, and monthly retention trends.
+
+### 🎯 Project Objectives
 
 - Analyze customer purchasing behavior and transaction performance.
 - Calculate revenue from completed orders.
 - Identify repeat customers and one-time customers.
 - Measure the repeat customer rate.
-- Analyze revenue by product and product category.
-- Calculate monthly customer retention using cohort analysis.
-- Identify customer retention trends and improvement opportunities.
+- Identify top customers based on revenue.
+- Analyze product and category revenue.
+- Examine monthly customer activity.
+- Perform cohort-based customer retention analysis.
+- Identify customer retention trends and business improvement opportunities.
 
-## 🛠️ Tools & Technologies
+### 🛠️ Tools & Technologies
 
-- **Database:** MySQL
-- **SQL Environment:** MySQL Workbench
-- **Query Language:** SQL
-- **SQL Concepts:** JOINs, aggregate functions, subqueries, CTEs, window functions, and date functions.
+| Tool | Purpose |
+|---|---|
+| MySQL | Database management and analysis |
+| MySQL Workbench | SQL query execution |
+| SQL | Data analysis and business insights |
 
-## 📂 Dataset Description
+**SQL Concepts Used:**
+
+- SELECT, WHERE, ORDER BY
+- Aggregate Functions
+- GROUP BY and HAVING
+- INNER JOIN and LEFT JOIN
+- Subqueries
+- Common Table Expressions (CTEs)
+- CASE Statements
+- Window Functions
+- DENSE_RANK()
+- LAG()
+- Date and Time Functions
+- Cohort Analysis
+
+### 📂 Dataset Description
+
+The project uses four CSV datasets:
 
 | Dataset | Description |
 |---|---|
-| Customers | Customer details and identifiers |
-| Orders | Order dates, customer relationships, and order statuses |
-| Products | Product details and categories |
-| Order Items | Product-level order details, quantities, and prices |
+| customers.csv | Customer details and identifiers |
+| orders.csv | Order dates, customer relationships, and order statuses |
+| products.csv | Product information and categories |
+| order_items.csv | Product-level order details, quantities, and prices |
 
-## 🔍 Analysis Performed
+### 🔍 Analysis Performed
 
-- **Data Quality Analysis:** Checked missing values, duplicate records, invalid values, and table relationships.
-- **Business Performance Analysis:** Analyzed order statuses, revenue, monthly revenue, and product performance.
-- **Customer Behavior Analysis:** Identified repeat customers, one-time customers, and customer-level revenue.
-- **Purchase Analysis:** Examined first and most recent purchase dates and time between consecutive purchases.
-- **Cohort Analysis:** Grouped customers by their first completed purchase month and calculated monthly retention rates.
-- **Advanced SQL Analysis:** Used CTEs, `DENSE_RANK()`, `LAG()`, and window functions.
+**1. Data Quality Analysis**
 
-## 📊 Key Findings
+- Checked missing values and duplicate records.
+- Examined order statuses.
+- Reviewed data consistency and table relationships.
 
-The SQL analysis generates results for:
+**2. Business Performance Analysis**
 
-- Total customers and orders.
-- Revenue from completed orders.
-- Repeat customer count and rate.
-- Revenue by product and category.
-- Monthly revenue and active customers.
-- Monthly cohort retention percentages.
-- Customer rankings and purchase intervals.
+- Analyzed total customers and completed orders.
+- Calculated revenue from completed orders.
+- Examined monthly revenue trends.
+- Analyzed product and category performance.
 
-## 💡 Business Recommendations
+**3. Customer Behavior Analysis**
 
-- **Encourage Repeat Purchases:** Investigate opportunities to improve repeat purchasing.
-- **Improve Customer Retention:** Examine cohorts with lower retention rates.
-- **Optimize Product Performance:** Identify products and categories contributing the most revenue.
-- **Monitor Customer Engagement:** Evaluate purchasing frequency and retention trends.
+- Identified repeat and one-time customers.
+- Calculated repeat customer percentage.
+- Analyzed customer purchase frequency.
+- Identified high-value customers using revenue ranking.
+- Examined first and most recent purchase dates.
 
-## ▶️ How to Run the Project
+**4. Cohort Retention Analysis**
+
+- Identified each customer's first completed purchase month.
+- Grouped customers into monthly cohorts.
+- Tracked customer activity across subsequent months.
+- Calculated monthly customer retention percentages.
+- Created a cohort retention table for comparison.
+
+**5. Advanced SQL Analysis**
+
+- Used CTEs to organize complex queries.
+- Applied DENSE_RANK() to rank customers by revenue.
+- Used LAG() to compare consecutive customer purchases.
+- Calculated running monthly revenue using window functions.
+
+### 📊 SQL Analysis Screenshots
+
+The following screenshots demonstrate the SQL queries and their corresponding outputs.
+
+**1. Best-Selling Product Analysis**
+
+![Best-Selling Product Analysis](screenshots/01_best_selling_product.png)
+
+**2. Order Status Analysis**
+
+![Order Status Analysis](screenshots/02_order_status.png)
+
+**3. Category Revenue Analysis**
+
+![Category Revenue Analysis](screenshots/03_catagory_revenue.png)
+
+**4. Repeat Customer Rate Analysis**
+
+![Repeat Customer Rate](screenshots/04_repeat_customer_rate.png)
+
+**5. Cohort Retention Analysis**
+
+![Cohort Retention Analysis](screenshots/05_cohort_retention.png)
+
+**6. Final SQL Analysis Summary**
+
+![Final SQL Analysis Summary](screenshots/06_final_summary.png)
+
+### 📈 Key Business Findings
+
+Based on the SQL query outputs:
+
+| Metric | Result |
+|---|---:|
+| Total Customers Analyzed | 544 |
+| Repeat Customers | 369 |
+| Repeat Customer Rate | 67.83% |
+
+**Key Observations**
+
+- Repeat customers represent 67.83% of the analyzed customer base.
+- Customer purchase frequency helps distinguish one-time buyers from returning customers.
+- Revenue ranking helps identify customers contributing higher revenue.
+- Cohort analysis provides a month-by-month view of customer retention.
+- Monthly revenue analysis helps identify changes in business performance.
+
+### 💡 Business Recommendations
+
+- **Encourage Repeat Purchases:** Develop customer engagement strategies to encourage returning purchases.
+- **Improve Customer Retention:** Investigate cohorts with lower retention rates.
+- **Focus on High-Value Customers:** Identify and understand customers contributing higher revenue.
+- **Optimize Product Performance:** Monitor top-performing products and categories.
+- **Track Customer Engagement:** Regularly analyze purchasing frequency and monthly retention trends.
+
+### 📁 Project Structure
+
+```text
+Customer-Retention-Cohort-Analysis/
+│
+├── data/
+│   ├── customers.csv
+│   ├── orders.csv
+│   ├── products.csv
+│   └── order_items.csv
+│
+├── screenshots/
+│   ├── 01_best_selling_product.png
+│   ├── 02_order_status.png
+│   ├── 03_catagory_revenue.png
+│   ├── 04_repeat_customer_rate.png
+│   ├── 05_cohort_retention.png
+│   └── 06_final_summary.png
+│
+├── customer_retention_analysis.sql
+│
+└── README.md
+```
+
+### ▶️ How to Run the Project
 
 1. Install MySQL Server and MySQL Workbench.
-2. Import the four datasets into MySQL.
+2. Download or clone this repository.
 3. Create or select the database `customer_retention_db`.
-4. Open the `SQL` file in MySQL Workbench.
-5. Execute the queries in the documented order.
-6. Review the customer behavior, revenue, and cohort retention results.
+4. Import the four CSV datasets into MySQL.
+5. Ensure the imported table and column names match the SQL script.
+6. Open `customer_retention_analysis.sql` in MySQL Workbench.
+7. Execute the SQL queries in the documented order.
+8. Review the outputs for customer behavior, revenue analysis, and cohort retention.
 
-## ⚠️ Limitations
+### ⚠️ Limitations
 
-- Results depend on the quality and completeness of the source data.
-- Revenue calculations may exclude discounts, refunds, or other adjustments not included in the queries.
+- Analysis depends on the quality and completeness of the source datasets.
+- Revenue calculations may not include discounts, refunds, or other adjustments not represented in the queries.
 - Recent cohorts may have shorter observation periods than older cohorts.
 - Historical retention patterns do not guarantee future customer behavior.
 
-## 🚀 Future Improvements
+### 🚀 Future Improvements
 
-- Create a cohort retention heatmap.
-- Build an interactive dashboard using Power BI.
-- Organize SQL queries into separate files.
-- Add screenshots of key results and business insights.
+- Develop a cohort retention heatmap.
+- Build an interactive customer analytics dashboard using Power BI.
+- Expand customer segmentation analysis.
+- Explore additional customer purchasing patterns.
 
-## 👩‍💻 Author
+### 👩‍💻 Author
 
 **M. S. Madhumitha**
 

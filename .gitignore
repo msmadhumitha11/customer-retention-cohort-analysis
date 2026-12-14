@@ -1,0 +1,32 @@
+# Operating System Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary Files
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+# IDE and Editor Files
+.vscode/
+.idea/
+
+# MySQL Backup and Log Files
+*.sql.bak
+*.dump
+*.log
+*.err
+
+# Database Files
+*.ibd
+*.ibdata
+*.ibdata1
+*.ib_logfile*
+
+# Environment and Credentials
+.env
+.env.*
+!.env.example
